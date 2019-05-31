@@ -7,10 +7,10 @@
   "types": "declaration/index.d.ts",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "rm -rf dist/ declaration/ && npm run build:common && npm run build:esm && npm run replace",
-    "build:common": "tsc -p tsconfig.build.json --outDir ./dist/common --module commonjs",
-    "build:esm": "tsc -p tsconfig.build.json",
+    "start": "node init && ng serve",
+    "build": "node init && rm -rf dist/ declaration/ && npm run build:common && npm run build:esm && npm run replace",
+    "build:common": "node init && tsc -p tsconfig.build.json --outDir ./dist/common --module commonjs",
+    "build:esm": "node init && tsc -p tsconfig.build.json",
     "replace": "replace-in-file '/** @class */' '/*#__PURE__*/' dist/*/*.js",
     "build2": "ng build",
     "lint": "ng lint"

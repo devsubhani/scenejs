@@ -19,7 +19,8 @@
     "animation",
     "css",
     "requestAnimationFrame",
-    "motion"
+    "motion",
+    "react"
   ],
   "author": "Daybrush",
   "license": "MIT",
@@ -42,8 +43,8 @@
     "typescript": "^3.2.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "rollup -c && npm run declaration",
+    "start": "node init && react-scripts start",
+    "build": "node init && rollup -c && npm run declaration",
     "declaration": "rm -rf declaration && tsc -p tsconfig.declaration.json"
   },
   "eslintConfig": {
