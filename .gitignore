@@ -12,8 +12,8 @@ doc/
 outjs/
 declaration/
 build/
-.vscode/
 rollup-plugin-visualizer/
 statistics/
 .scene_cache
 *.mp4
+config.bat

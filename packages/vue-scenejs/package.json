@@ -1,6 +1,6 @@
 {
   "name": "vue-scenejs",
-  "version": "1.0.0-rc2",
+  "version": "1.0.0",
   "description": "A Vue Component that create JavaScript & CSS timeline-based animation with Scene.js",
   "main": "dist/scene.cjs.js",
   "module": "dist/scene.esm.js",
@@ -12,6 +12,7 @@
   },
   "keywords": [
     "scene",
+    "scene.js",
     "scenejs",
     "keyframes",
     "timeline",
@@ -30,7 +31,7 @@
   "homepage": "https://daybrush.com/scenejs",
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "rollup -c && npm run declaration",
+    "build": "node init && rollup -c && npm run declaration",
     "declaration": "rm -rf declaration && tsc -p tsconfig.declaration.json",
     "lint": "vue-cli-service lint"
   },
