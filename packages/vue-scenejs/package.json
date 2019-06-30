@@ -31,7 +31,7 @@
   "homepage": "https://daybrush.com/scenejs",
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "rollup -c && npm run declaration",
+    "build": "node init && rollup -c && npm run declaration",
     "declaration": "rm -rf declaration && tsc -p tsconfig.declaration.json",
     "lint": "vue-cli-service lint"
   },

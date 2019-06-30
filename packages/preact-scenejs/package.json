@@ -39,8 +39,8 @@
     "typescript": "^3.2.0"
   },
   "scripts": {
-    "start": "rollup -c rollup.config.demo.js -w",
-    "build": "rollup -c && npm run declaration && print-sizes ./dist ",
+    "start": "node init && rollup -c rollup.config.demo.js -w",
+    "build": "node init && rollup -c && npm run declaration && print-sizes ./dist ",
     "declaration": "rm -rf declaration && tsc -p tsconfig.declaration.json"
   }
 }
